@@ -14,6 +14,7 @@ https://letseatout.ai
 | Prescott Area, AZ | /prescott | 182 |
 | Cave Creek · Carefree, AZ | /cave-creek | 50 |
 | Wickenburg Area, AZ | /wickenburg | 35 |
+| US-60 Corridor, AZ | /us-60 | 10 |
 | Peoria, AZ | /peoria | 38 |
 | Queen Creek, AZ | /queen-creek | 144 |
 | Flagstaff & Area, AZ | /flagstaff | 208 |

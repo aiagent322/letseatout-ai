@@ -182,4 +182,16 @@
     <loc>https://letseatout.ai/palm-desert/</loc>
     <lastmod>2026-11-18</lastmod>
   </url>
+  <url>
+    <loc>https://letseatout.ai/us-60</loc>
+    <lastmod>2026-12-09</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://letseatout.ai/us-60/where-to-eat</loc>
+    <lastmod>2026-12-09</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
 </urlset>

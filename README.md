@@ -23,7 +23,7 @@ https://letseatout.ai
 | Payson & Rim Country, AZ | /payson | 66 |
 | Globe & Miami, AZ | /globe | 31 |
 | Show Low & Snowflake, AZ | /show-low | 33 |
-| Kingman & Area, AZ | /kingman | 44 |
+| Kingman & Area, AZ | /kingman | 49 |
 | Winslow & Holbrook, AZ | /winslow | 35 |
 | Grand Canyon Area, AZ | /grand-canyon | 30 |
 | Indio, CA | /indio/ | 118 |

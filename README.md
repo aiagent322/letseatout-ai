@@ -29,6 +29,7 @@ https://letseatout.ai
 | Indio, CA | /indio/ | 118 |
 | Coachella, CA | /coachella/ | 55 |
 | Palm Desert, CA | /palm-desert/ | 220 |
+| Burbank, CA | /burbank/ | 32 |
 | Mineral Wells, TX | /mineral-wells | 33 |
 | Stephenville, TX | /stephenville | 38 |
 | Gonzales, TX | /gonzales | 29 |
@@ -37,7 +38,7 @@ https://letseatout.ai
 | Hamilton, TX | /hamilton | 14 |
 | Karnes City, TX | /karnes-city | 12 |
 
-**Network Total: 1,918 listings**
+**Network Total: 1,950 listings**
 
 ## Architecture
 

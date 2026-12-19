@@ -31,7 +31,8 @@
     '/mineral-wells': [32.809971, -98.113014],
     '/stephenville': [32.219643, -98.202260],
     '/gonzales': [29.502042, -97.454034],
-    '/stanton': [32.130740, -101.792072]
+    '/stanton': [32.130740, -101.792072],
+    '/decatur': [33.227780, -97.584440]
   };
 
   function milesBetween(latitude, longitude, lat, lng) {

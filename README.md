@@ -33,8 +33,9 @@ https://letseatout.ai
 | Stephenville, TX | /stephenville | 38 |
 | Gonzales, TX | /gonzales | 29 |
 | Stanton, TX | /stanton | 7 |
+| Decatur, TX | /decatur | 43 |
 
-**Network Total: 1,849 listings**
+**Network Total: 1,892 listings**
 
 ## Architecture
 

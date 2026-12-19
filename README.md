@@ -31,8 +31,9 @@ https://letseatout.ai
 | Palm Desert, CA | /palm-desert/ | 220 |
 | Mineral Wells, TX | /mineral-wells | 33 |
 | Stephenville, TX | /stephenville | 38 |
+| Gonzales, TX | /gonzales | 29 |
 
-**Network Total: 1,813 listings**
+**Network Total: 1,842 listings**
 
 ## Architecture
 

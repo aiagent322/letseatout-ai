@@ -30,7 +30,8 @@
     '/coachella': [33.690380, -116.143128],
     '/palm-desert': [33.737635, -116.364145],
     '/mineral-wells': [32.809971, -98.113014],
-    '/stephenville': [32.219643, -98.202260]
+    '/stephenville': [32.219643, -98.202260],
+    '/gonzales': [29.502042, -97.454034]
   };
 
   function milesBetween(latitude, longitude, lat, lng) {

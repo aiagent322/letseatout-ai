@@ -35,8 +35,9 @@ https://letseatout.ai
 | Stanton, TX | /stanton | 7 |
 | Decatur, TX | /decatur | 43 |
 | Hamilton, TX | /hamilton | 14 |
+| Karnes City, TX | /karnes-city | 12 |
 
-**Network Total: 1,906 listings**
+**Network Total: 1,918 listings**
 
 ## Architecture
 

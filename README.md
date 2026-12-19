@@ -30,8 +30,9 @@ https://letseatout.ai
 | Coachella, CA | /coachella/ | 55 |
 | Palm Desert, CA | /palm-desert/ | 220 |
 | Mineral Wells, TX | /mineral-wells | 33 |
+| Stephenville, TX | /stephenville | 38 |
 
-**Network Total: 1,775 listings**
+**Network Total: 1,813 listings**
 
 ## Architecture
 

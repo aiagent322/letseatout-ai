@@ -25,6 +25,8 @@ https://letseatout.ai
 | Show Low & Snowflake, AZ | /show-low | 33 |
 | Kingman & Area, AZ | /kingman | 49 |
 | Winslow & Holbrook, AZ | /winslow | 35 |
+| Benson, AZ | /benson | 26 |
+| Willcox & Bowie, AZ | /willcox | 20 |
 | Grand Canyon Area, AZ | /grand-canyon | 30 |
 | Indio, CA | /indio/ | 118 |
 | Coachella, CA | /coachella/ | 55 |
@@ -39,7 +41,7 @@ https://letseatout.ai
 | Hamilton, TX | /hamilton | 14 |
 | Karnes City, TX | /karnes-city | 12 |
 
-**Network Total: 2,078 listings**
+**Network Total: 2,124 listings**
 
 ## Architecture
 
@@ -64,6 +66,8 @@ letseatout-ai/
 ├── show-low/index.html     ← letseatout.ai/show-low
 ├── kingman/index.html      ← letseatout.ai/kingman
 ├── winslow/index.html      ← letseatout.ai/winslow
+├── benson/index.html       ← letseatout.ai/benson
+├── willcox/index.html      ← letseatout.ai/willcox
 ├── grand-canyon/index.html ← letseatout.ai/grand-canyon
 ├── sitemap.xml
 ├── robots.txt

@@ -10,7 +10,7 @@ https://letseatout.ai
 | Market | URL | Listings |
 |--------|-----|----------|
 | Scottsdale, AZ | /scottsdale | 124 |
-| Sedona Area, AZ | /sedona | 81 |
+| Sedona Area, AZ | /sedona | 94 |
 | Prescott Area, AZ | /prescott | 219 |
 | Cave Creek · Carefree, AZ | /cave-creek | 50 |
 | Wickenburg Area, AZ | /wickenburg | 36 |
@@ -42,7 +42,7 @@ https://letseatout.ai
 | Hamilton, TX | /hamilton | 14 |
 | Karnes City, TX | /karnes-city | 12 |
 
-**Network Total: 2,139 listings**
+**Network Total: 2,152 listings**
 
 ## Architecture
 

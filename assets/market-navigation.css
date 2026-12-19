@@ -1,6 +1,6 @@
-/* Keep the two market rows within the sticky header at every viewport size. */
+/* Keep the three market rows within the sticky header at every viewport size. */
 :root {
-  --market-nav-height: 82px;
+  --market-nav-height: 123px;
   --sticky-header-height: calc(var(--hdr-h, 70px) + var(--market-nav-height));
   scroll-padding-top: calc(var(--sticky-header-height) + 12px);
 }

@@ -27,7 +27,8 @@
     '/grand-canyon': [36.059483, -112.157912],
     '/indio': [33.731639, -116.235971],
     '/coachella': [33.690380, -116.143128],
-    '/palm-desert': [33.737635, -116.364145]
+    '/palm-desert': [33.737635, -116.364145],
+    '/mineral-wells': [32.809971, -98.113014]
   };
 
   function milesBetween(latitude, longitude, lat, lng) {

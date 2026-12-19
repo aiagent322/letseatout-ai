@@ -1,6 +1,6 @@
-# LetsEatOut.ai — Arizona and California Restaurant Directory
+# LetsEatOut.ai — Arizona, California and Texas Restaurant Directory
 
-Free restaurant directories for Arizona and California. No pay-to-play. No fake ratings. Just where to eat.
+Free restaurant directories for Arizona, California and Texas. No pay-to-play. No fake ratings. Just where to eat.
 
 ## Live Site
 https://letseatout.ai
@@ -11,7 +11,7 @@ https://letseatout.ai
 |--------|-----|----------|
 | Scottsdale, AZ | /scottsdale | 124 |
 | Sedona Area, AZ | /sedona | 81 |
-| Prescott Area, AZ | /prescott | 182 |
+| Prescott Area, AZ | /prescott | 219 |
 | Cave Creek · Carefree, AZ | /cave-creek | 50 |
 | Wickenburg Area, AZ | /wickenburg | 36 |
 | US-60 Corridor, AZ | /us-60 | 40 |
@@ -29,8 +29,9 @@ https://letseatout.ai
 | Indio, CA | /indio/ | 118 |
 | Coachella, CA | /coachella/ | 55 |
 | Palm Desert, CA | /palm-desert/ | 220 |
+| Mineral Wells, TX | /mineral-wells | 33 |
 
-**Network Total: 1,657 listings**
+**Network Total: 1,775 listings**
 
 ## Architecture
 

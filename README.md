@@ -32,8 +32,9 @@ https://letseatout.ai
 | Mineral Wells, TX | /mineral-wells | 33 |
 | Stephenville, TX | /stephenville | 38 |
 | Gonzales, TX | /gonzales | 29 |
+| Stanton, TX | /stanton | 7 |
 
-**Network Total: 1,842 listings**
+**Network Total: 1,849 listings**
 
 ## Architecture
 

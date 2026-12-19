@@ -34,8 +34,9 @@ https://letseatout.ai
 | Gonzales, TX | /gonzales | 29 |
 | Stanton, TX | /stanton | 7 |
 | Decatur, TX | /decatur | 43 |
+| Hamilton, TX | /hamilton | 14 |
 
-**Network Total: 1,892 listings**
+**Network Total: 1,906 listings**
 
 ## Architecture
 

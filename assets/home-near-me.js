@@ -33,7 +33,8 @@
     '/stephenville': [32.219643, -98.202260],
     '/gonzales': [29.502042, -97.454034],
     '/stanton': [32.130740, -101.792072],
-    '/decatur': [33.227780, -97.584440]
+    '/decatur': [33.227780, -97.584440],
+    '/hamilton': [31.682220, -98.136670]
   };
 
   function milesBetween(latitude, longitude, lat, lng) {

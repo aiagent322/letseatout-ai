@@ -35,7 +35,8 @@
     '/stanton': [32.130740, -101.792072],
     '/decatur': [33.227780, -97.584440],
     '/hamilton': [31.682220, -98.136670],
-    '/karnes-city': [28.888200, -97.901300]
+    '/karnes-city': [28.888200, -97.901300],
+    '/denton': [33.216390, -97.129170]
   };
 
   function milesBetween(latitude, longitude, lat, lng) {

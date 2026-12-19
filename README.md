@@ -36,8 +36,9 @@ https://letseatout.ai
 | Decatur, TX | /decatur | 43 |
 | Hamilton, TX | /hamilton | 14 |
 | Karnes City, TX | /karnes-city | 12 |
+| Denton, TX | /denton | 58 |
 
-**Network Total: 1,918 listings**
+**Network Total: 1,976 listings**
 
 ## Architecture
 

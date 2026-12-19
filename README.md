@@ -19,7 +19,7 @@ https://letseatout.ai
 | Queen Creek, AZ | /queen-creek | 144 |
 | Flagstaff & Area, AZ | /flagstaff | 208 |
 | Buckeye, AZ | /buckeye | 93 |
-| Verde Valley, AZ | /verde-valley | 72 |
+| Verde Valley, AZ | /verde-valley | 74 |
 | Payson & Rim Country, AZ | /payson | 66 |
 | Globe & Miami, AZ | /globe | 31 |
 | Show Low & Snowflake, AZ | /show-low | 33 |
@@ -42,7 +42,7 @@ https://letseatout.ai
 | Hamilton, TX | /hamilton | 14 |
 | Karnes City, TX | /karnes-city | 12 |
 
-**Network Total: 2,137 listings**
+**Network Total: 2,139 listings**
 
 ## Architecture
 

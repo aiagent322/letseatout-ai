@@ -31,6 +31,7 @@ https://letseatout.ai
 | Palm Desert, CA | /palm-desert/ | 220 |
 | Burbank, CA | /burbank/ | 32 |
 | Mineral Wells, TX | /mineral-wells | 33 |
+| Weatherford, TX | /weatherford | 128 |
 | Stephenville, TX | /stephenville | 38 |
 | Gonzales, TX | /gonzales | 29 |
 | Stanton, TX | /stanton | 7 |
@@ -38,7 +39,7 @@ https://letseatout.ai
 | Hamilton, TX | /hamilton | 14 |
 | Karnes City, TX | /karnes-city | 12 |
 
-**Network Total: 1,950 listings**
+**Network Total: 2,078 listings**
 
 ## Architecture
 

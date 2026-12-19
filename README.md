@@ -27,6 +27,7 @@ https://letseatout.ai
 | Winslow & Holbrook, AZ | /winslow | 35 |
 | Benson, AZ | /benson | 26 |
 | Willcox & Bowie, AZ | /willcox | 20 |
+| Tombstone, AZ | /tombstone | 13 |
 | Grand Canyon Area, AZ | /grand-canyon | 30 |
 | Indio, CA | /indio/ | 118 |
 | Coachella, CA | /coachella/ | 55 |
@@ -41,7 +42,7 @@ https://letseatout.ai
 | Hamilton, TX | /hamilton | 14 |
 | Karnes City, TX | /karnes-city | 12 |
 
-**Network Total: 2,124 listings**
+**Network Total: 2,137 listings**
 
 ## Architecture
 
@@ -68,6 +69,7 @@ letseatout-ai/
 ├── winslow/index.html      ← letseatout.ai/winslow
 ├── benson/index.html       ← letseatout.ai/benson
 ├── willcox/index.html      ← letseatout.ai/willcox
+├── tombstone/index.html    ← letseatout.ai/tombstone
 ├── grand-canyon/index.html ← letseatout.ai/grand-canyon
 ├── sitemap.xml
 ├── robots.txt

@@ -41,6 +41,7 @@ https://letseatout.ai
 | Decatur, TX | /decatur | 43 |
 | Hamilton, TX | /hamilton | 14 |
 | Karnes City, TX | /karnes-city | 12 |
+| Tijuana, Baja California | /tijuana/ | 100 |
 | Rosarito, Baja California | /rosarito/ | 27 |
 | Ensenada, Baja California | /ensenada/ | 52 |
 | Valle de Guadalupe, Baja California | /valle-de-guadalupe/ | 17 |
@@ -65,7 +66,7 @@ https://letseatout.ai
 | Santa Rosalía, Baja California | /santa-rosalia/ | 4 |
 | San Felipe, Baja California | /san-felipe/ | 9 |
 
-**Network Total: 2,539 listings**
+**Network Total: 2,639 listings**
 
 ## Architecture
 
@@ -108,7 +109,7 @@ letseatout-ai/
 
 ## Baja California
 
-The Baja section lives at /baja with one market per town or cluster of towns, built from Google Maps business listings and ordered down the Pacific side of the peninsula, then back up the Gulf of California side. Tijuana is not covered. A place needs a located address, map coordinates, and a phone number or posted hours.
+The Baja section lives at /baja with one market per town or cluster of towns, built from Google Maps business listings and ordered down the Pacific side of the peninsula, then back up the Gulf of California side. Tijuana is a curated list of top-rated places in its tourist areas, not full coverage. A place needs a located address, map coordinates, and a phone number or posted hours.
 
 ## Adding a New City
 

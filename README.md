@@ -42,7 +42,7 @@ https://letseatout.ai
 | Hamilton, TX | /hamilton | 14 |
 | Karnes City, TX | /karnes-city | 12 |
 | Rosarito, Baja California | /rosarito/ | 27 |
-| Ensenada, Baja California | /ensenada/ | 51 |
+| Ensenada, Baja California | /ensenada/ | 52 |
 | Valle de Guadalupe, Baja California | /valle-de-guadalupe/ | 17 |
 | Maneadero · La Bufadora, Baja California | /maneadero-la-bufadora/ | 13 |
 | San Vicente, Baja California | /san-vicente/ | 4 |
@@ -58,13 +58,14 @@ https://letseatout.ai
 | San José del Cabo, Baja California | /san-jose-del-cabo/ | 40 |
 | Los Barriles, Baja California | /los-barriles-east-cape/ | 15 |
 | Santiago · Miraflores, Baja California | /santiago-miraflores/ | 3 |
+| El Triunfo, Baja California | /el-triunfo/ | 5 |
 | La Paz, Baja California | /la-paz/ | 27 |
 | Loreto, Baja California | /loreto/ | 8 |
-| Mulegé, Baja California | /mulege/ | 3 |
+| Mulegé, Baja California | /mulege/ | 6 |
 | Santa Rosalía, Baja California | /santa-rosalia/ | 4 |
 | San Felipe, Baja California | /san-felipe/ | 9 |
 
-**Network Total: 2,530 listings**
+**Network Total: 2,539 listings**
 
 ## Architecture
 

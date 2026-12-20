@@ -11,12 +11,12 @@
 </script>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Let's Eat Out · Mulegé — 3 Restaurants, Bars &amp; Cafés</title>
-<meta name="description" content="Free guide to 3 Mulegé restaurants and cafés in Baja California Sur, Mexico. No reviews, no pay-to-play, no fake ratings.">
+<title>Let's Eat Out · Mulegé &amp; Bahía Concepción — 6 Restaurants</title>
+<meta name="description" content="Free guide to 6 Mulegé &amp; Bahía Concepción, Baja California Sur restaurants, bars and cafés. No reviews, no pay-to-play, no fake ratings.">
 <meta name="theme-color" content="#C41E3A">
 <meta property="og:type" content="website">
-<meta property="og:title" content="Let's Eat Out · Mulegé — 3 Restaurants, Bars &amp; Cafés">
-<meta property="og:description" content="Free guide to 3 Mulegé restaurants and cafés in Baja California Sur, Mexico. No reviews, no pay-to-play, no fake ratings.">
+<meta property="og:title" content="Let's Eat Out · Mulegé &amp; Bahía Concepción — 6 Restaurants">
+<meta property="og:description" content="Free guide to 6 Mulegé &amp; Bahía Concepción, Baja California Sur restaurants, bars and cafés. No reviews, no pay-to-play, no fake ratings.">
 <meta property="og:url" content="https://letseatout.ai/mulege/">
 <meta property="og:image" content="https://letseatout.ai/og-home.png">
 <meta name="twitter:card" content="summary_large_image">
@@ -29,7 +29,7 @@
 <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/assets/styles.css">
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"WebPage","name":"Let's Eat Out · Mulegé","description":"Free restaurant directory for Mulegé, Baja California Sur, Mexico. 3 listings.","url":"https://letseatout.ai/mulege/","publisher":{"@type":"Organization","name":"Let's Eat Out","url":"https://letseatout.ai"}}
+{"@context":"https://schema.org","@type":"WebPage","name":"Let's Eat Out · Mulegé & Bahía Concepción","description":"Free restaurant directory for Mulegé & Bahía Concepción, Baja California Sur, Mexico. 6 listings.","url":"https://letseatout.ai/mulege/","publisher":{"@type":"Organization","name":"Let's Eat Out","url":"https://letseatout.ai"}}
 </script>
 <link rel="stylesheet" href="/assets/market-navigation.css">
 <script src="/assets/market-navigation.js" defer></script>
@@ -131,6 +131,7 @@
         <a href="/san-jose-del-cabo/">San José del Cabo</a>
         <a href="/los-barriles-east-cape/">Los Barriles</a>
         <a href="/santiago-miraflores/">Santiago · Miraflores</a>
+        <a href="/el-triunfo/">El Triunfo</a>
         <a href="/la-paz/">La Paz</a>
         <a href="/loreto/">Loreto</a>
         <a href="/mulege/" aria-current="page">Mulegé</a>
@@ -145,14 +146,14 @@
   <div class="container">
     <div class="hero-content">
       <div>
-        <h1>Where to Eat in <em>Mulegé</em></h1>
-        <p class="hero-sub">Browse restaurants and bars in Mulegé, Baja California Sur, Mexico.</p>
+        <h1>Where to Eat in <em>Mulegé &amp; Bahía Concepción</em></h1>
+        <p class="hero-sub">Browse restaurants, cafés, and bars in Mulegé and Bahía Concepción, Baja California Sur, Mexico.</p>
         <div class="hero-promise">✦ No reviews &nbsp;·&nbsp; No pay-to-play &nbsp;·&nbsp; No fake ratings</div>
-        <a href="/mulege/where-to-eat" class="guide-link">📖 Where to Eat in Mulegé — Dining Guide</a>
+        <a href="/mulege/where-to-eat" class="guide-link">📖 Where to Eat in Mulegé &amp; Bahía Concepción — Dining Guide</a>
         <a href="/#cities" class="guide-link">Browse all dining markets</a>
       </div>
       <div class="hero-stats">
-        <div class="hero-stat"><div class="num">3</div><div class="lbl">Dining Listings</div></div>
+        <div class="hero-stat"><div class="num">6</div><div class="lbl">Dining Listings</div></div>
         <div class="hero-stat"><div class="num" id="statCuisines">—</div><div class="lbl">Cuisines</div></div>
         <div class="hero-stat"><div class="num" id="statAreas">—</div><div class="lbl">Areas</div></div>
       </div>
@@ -172,7 +173,10 @@
       <div class="cuisine-scroll" id="cuisineScroll">
         <button type="button" class="near-me-chip" id="nearMeBtn" onclick="toggleNearMe()"><span class="nm-icon">📍</span><span class="nm-spinner"></span> Near Me</button>
         <button type="button" class="cuisine-chip active" onclick="filterByCuisine(this,'All')">All</button>
+        <button type="button" class="cuisine-chip" onclick="filterByCuisine(this,&quot;Breakfast&quot;)">Breakfast</button>
         <button type="button" class="cuisine-chip" onclick="filterByCuisine(this,&quot;Mexican&quot;)">Mexican</button>
+        <button type="button" class="cuisine-chip" onclick="filterByCuisine(this,&quot;Restaurant&quot;)">Restaurant</button>
+        <button type="button" class="cuisine-chip" onclick="filterByCuisine(this,&quot;Seafood&quot;)">Seafood</button>
       </div>
       <button type="button" class="slider-arrow" onclick="document.getElementById('cuisineScroll').scrollBy({left:200,behavior:'smooth'})" aria-label="Scroll right">▶</button>
     </div>
@@ -185,8 +189,9 @@
       <div class="sidebar-box">
         <h4>Browse by Area</h4>
         <ul class="zone-list" id="zoneList" role="listbox" aria-label="Filter by area">
-          <li class="z-active" role="option" aria-selected="true" tabindex="0" onclick="filterByZone('All',this)" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();filterByZone('All',this)}"><span>All Mulegé</span><span class="ct" id="zc-all">—</span></li>
-          <li role="option" aria-selected="false" tabindex="0" onclick="filterByZone('area1',this)" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();filterByZone('area1',this)}"><span>Mulegé</span><span class="ct" id="zc-area1">—</span></li>
+          <li class="z-active" role="option" aria-selected="true" tabindex="0" onclick="filterByZone('All',this)" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();filterByZone('All',this)}"><span>All Mulegé &amp; Bahía Concepción</span><span class="ct" id="zc-all">—</span></li>
+          <li role="option" aria-selected="false" tabindex="0" onclick="filterByZone('area1',this)" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();filterByZone('area1',this)}"><span>Bahía Concepción</span><span class="ct" id="zc-area1">—</span></li>
+          <li role="option" aria-selected="false" tabindex="0" onclick="filterByZone('area2',this)" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();filterByZone('area2',this)}"><span>Mulegé</span><span class="ct" id="zc-area2">—</span></li>
         </ul>
       </div>
     </div>
@@ -228,12 +233,12 @@
   <div class="container">
     <div>
       <div class="brand">Let's <span>Eat Out</span></div>
-      <div style="margin-top:6px">Mulegé dining guide · <a href="/">letseatout.ai</a></div>
+      <div style="margin-top:6px">Mulegé &amp; Bahía Concepción dining guide · <a href="/">letseatout.ai</a></div>
       <div style="margin-top:6px">Listing details sourced from Google Maps business listings, checked 2026-12-20. Confirm hours with the business.</div>
       <div style="margin-top:4px">Advertise: <a href="/cdn-cgi/l/email-protection#82ebece4edc2eee7f6f1e7e3f6edf7f6ace3eb"><span class="__cf_email__" data-cfemail="0e676068614e626b7a7d6b6f7a617b7a206f67">[email&#160;protected]</span></a></div>
     </div>
     <div class="legal">
-      Restaurants and bars in Mulegé are listed free. We sell banner advertising only — no paid placement, no paid rankings.<br>
+      Restaurants and bars in Mulegé &amp; Bahía Concepción are listed free. We sell banner advertising only — no paid placement, no paid rankings.<br>
       <span style="color:rgba(255,255,255,.3)">© 2026 LetsEatOut.ai — All rights reserved · <a href="/privacy" style="color:rgba(255,255,255,.4)">Privacy</a> · <a href="/terms" style="color:rgba(255,255,255,.4)">Terms</a></span>
     </div>
   </div>
@@ -246,12 +251,18 @@
 const DATA = [
 {"name":"Casa Mayoral Restaurant-Bar","address":"Galván entre Zaragoza, Centro","city":"Mulegé","state":"B.C.S.","zip":"23900","cuisine":"Mexican","is_chain":false,"chain_name":"","zone":"Mulegé","lat":26.8900707,"lng":-111.9835822,"checkedOn":"2026-12-20","description":"A Mexican restaurant at Galván entre Zaragoza, Centro in Mulegé.","id":"RB-MULEGE-00001"},
 {"name":"Las Casitas Restaurant","address":"Francisco I. Madero 50, Centro","city":"Mulegé","state":"B.C.S.","zip":"23920","cuisine":"Mexican","is_chain":false,"chain_name":"","zone":"Mulegé","lat":26.8905507,"lng":-111.982272,"checkedOn":"2026-12-20","description":"A Mexican restaurant at Francisco I. Madero 50, Centro in Mulegé.","id":"RB-MULEGE-00002"},
-{"name":"Restaurant Bar Los Equipales","address":"Moctezuma 70, Centro","city":"Mulegé","state":"B.C.S.","zip":"23900","cuisine":"Mexican","is_chain":false,"chain_name":"","phone":"+52 615 153 0330","zone":"Mulegé","lat":26.8911116,"lng":-111.9844865,"checkedOn":"2026-12-20","description":"A Mexican restaurant at Moctezuma 70, Centro in Mulegé.","id":"RB-MULEGE-00003"}
+{"name":"Nomadico Baja Coffee and Brunch","address":"Carretera Transpeninsular Km 108.5, Playa El Burro","city":"Heróica de Mulegé","state":"B.C.S.","zip":"23900","cuisine":"Breakfast","is_chain":false,"chain_name":"","phone":"+52 55 2084 1333","zone":"Bahía Concepción","lat":26.7331933,"lng":-111.907206,"checkedOn":"2026-12-20","description":"A breakfast and brunch restaurant at Carretera Transpeninsular Km 108.5, Playa El Burro in Heróica de Mulegé.","id":"RB-MULEGE-00003"},
+{"name":"Restaurant Bar Los Equipales","address":"Moctezuma 70, Centro","city":"Mulegé","state":"B.C.S.","zip":"23900","cuisine":"Mexican","is_chain":false,"chain_name":"","phone":"+52 615 153 0330","zone":"Mulegé","lat":26.8911116,"lng":-111.9844865,"checkedOn":"2026-12-20","description":"A Mexican restaurant at Moctezuma 70, Centro in Mulegé.","id":"RB-MULEGE-00004"},
+{"name":"Restaurant JC'S","address":"Playa El Burro, Bahía Concepción","city":"Mulegé","state":"B.C.S.","zip":"23900","cuisine":"Restaurant","is_chain":false,"chain_name":"","phone":"+52 615 107 3575","zone":"Bahía Concepción","lat":26.7330744,"lng":-111.9104181,"checkedOn":"2026-12-20","description":"A restaurant at Playa El Burro, Bahía Concepción in Mulegé.","id":"RB-MULEGE-00005"},
+{"name":"Restaurante Bar Ana","address":"Playa Santispac, Bahia B.C.S.","city":"Concepción","state":"B.C.S.","zip":"23903","cuisine":"Seafood","is_chain":false,"chain_name":"","phone":"+52 615 114 7294","zone":"Bahía Concepción","lat":26.7666993,"lng":-111.8853286,"checkedOn":"2026-12-20","description":"A seafood restaurant at Playa Santispac, Bahia B.C.S. in Concepción.","id":"RB-MULEGE-00006"}
 ];
 
 // ZONE MAP
 const ZONE_MAP = {
   "area1": [
+    "Bahía Concepción"
+  ],
+  "area2": [
     "Mulegé"
   ]
 };

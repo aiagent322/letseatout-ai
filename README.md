@@ -1,6 +1,6 @@
-# LetsEatOut.ai — Arizona, California and Texas Restaurant Directory
+# LetsEatOut.ai — Arizona, California, Texas and Baja California Restaurant Directory
 
-Free restaurant directories for Arizona, California and Texas. No pay-to-play. No fake ratings. Just where to eat.
+Free restaurant directories for Arizona, California, Texas and Baja California. No pay-to-play. No fake ratings. Just where to eat.
 
 ## Live Site
 https://letseatout.ai
@@ -41,8 +41,30 @@ https://letseatout.ai
 | Decatur, TX | /decatur | 43 |
 | Hamilton, TX | /hamilton | 14 |
 | Karnes City, TX | /karnes-city | 12 |
+| Rosarito, Baja California | /rosarito/ | 27 |
+| Ensenada, Baja California | /ensenada/ | 51 |
+| Valle de Guadalupe, Baja California | /valle-de-guadalupe/ | 17 |
+| Maneadero · La Bufadora, Baja California | /maneadero-la-bufadora/ | 13 |
+| San Vicente, Baja California | /san-vicente/ | 4 |
+| San Quintín, Baja California | /san-quintin/ | 22 |
+| El Rosario · Cataviña, Baja California | /el-rosario-catavina/ | 3 |
+| Guerrero Negro, Baja California | /guerrero-negro/ | 12 |
+| San Ignacio, Baja California | /san-ignacio/ | 4 |
+| Ciudad Constitución, Baja California | /ciudad-constitucion/ | 12 |
+| Puerto San Carlos, Baja California | /puerto-san-carlos/ | 10 |
+| Todos Santos, Baja California | /todos-santos/ | 19 |
+| Pescadero · Cerritos, Baja California | /pescadero-cerritos/ | 12 |
+| Cabo San Lucas, Baja California | /cabo-san-lucas/ | 63 |
+| San José del Cabo, Baja California | /san-jose-del-cabo/ | 40 |
+| Los Barriles, Baja California | /los-barriles-east-cape/ | 15 |
+| Santiago · Miraflores, Baja California | /santiago-miraflores/ | 3 |
+| La Paz, Baja California | /la-paz/ | 27 |
+| Loreto, Baja California | /loreto/ | 8 |
+| Mulegé, Baja California | /mulege/ | 3 |
+| Santa Rosalía, Baja California | /santa-rosalia/ | 4 |
+| San Felipe, Baja California | /san-felipe/ | 9 |
 
-**Network Total: 2,152 listings**
+**Network Total: 2,530 listings**
 
 ## Architecture
 
@@ -82,6 +104,10 @@ letseatout-ai/
 1. Push to GitHub main branch
 2. Cloudflare Pages auto-deploys on push
 3. Custom domain: letseatout.ai (set in Cloudflare Pages settings)
+
+## Baja California
+
+The Baja section lives at /baja with one market per town or cluster of towns, built from Google Maps business listings and ordered down the Pacific side of the peninsula, then back up the Gulf of California side. Tijuana is not covered. A place needs a located address, map coordinates, and a phone number or posted hours.
 
 ## Adding a New City
 

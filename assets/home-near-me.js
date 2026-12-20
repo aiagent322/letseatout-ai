@@ -64,7 +64,10 @@
     '/loreto': [25.978615, -111.346570],
     '/mulege': [26.817450, -111.942216],
     '/santa-rosalia': [27.338853, -112.268189],
-    '/san-felipe': [31.022193, -114.837174]
+    '/san-felipe': [31.022193, -114.837174],
+    '/mexicali': [32.648824, -115.449698],
+    '/tecate': [32.569703, -116.636310],
+    '/los-algodones': [32.716158, -114.729749]
   };
 
   function milesBetween(latitude, longitude, lat, lng) {

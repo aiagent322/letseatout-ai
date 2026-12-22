@@ -1,0 +1,638 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-7KGYGFNY0F"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-7KGYGFNY0F');
+</script>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Restaurant Chain Locators: 59 Brands | Let's Eat Out</title>
+<meta name="description" content="Find a location for 59 restaurant, coffee and dessert chains. Each link goes to the brand's own website to search for a restaurant near you.">
+<meta name="theme-color" content="#C41E3A">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Restaurant Chain Locators: 59 Brands | Let's Eat Out">
+<meta property="og:description" content="Find a location for 59 restaurant, coffee and dessert chains. Each link goes to the brand's own website to search for a restaurant near you.">
+<meta property="og:url" content="https://letseatout.ai/brands/">
+<meta property="og:image" content="https://letseatout.ai/og-home.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://letseatout.ai/brands/">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🍽️</text></svg>">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root {
+  --red:#C41E3A;--red-dark:#9E1830;--red-light:#F9E8EC;
+  --gold:#C8973E;--gold-light:#F7F0E3;
+  --dark:#1A1A1A;--text:#1A1A1A;--text-mid:#555;--text-light:#888;
+  --cream:#FFFBF5;--white:#FFFFFF;
+  --border:#E8E0D8;--border-light:#F0EBE5;
+  --shadow-s:0 1px 3px rgba(0,0,0,.06);
+  --shadow-m:0 4px 16px rgba(0,0,0,.08);
+  --r:8px;--r-lg:12px;
+}
+*{margin:0;padding:0;box-sizing:border-box;}
+body{font-family:'Plus Jakarta Sans',sans-serif;color:var(--text);background:var(--cream);-webkit-font-smoothing:antialiased;}
+.container{width:100%;max-width:900px;margin:0 auto;padding:0 16px;}
+
+/* HEADER */
+header{background:var(--white);border-bottom:3px solid var(--red);position:sticky;top:0;z-index:100;box-shadow:var(--shadow-m);}
+.header-inner{display:flex;align-items:center;justify-content:space-between;padding:12px 0;}
+.logo{display:flex;align-items:center;gap:10px;text-decoration:none;}
+.logo-mark{width:40px;height:40px;background:var(--red);border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:18px;}
+.logo-text-wrap{display:flex;flex-direction:column;}
+.logo-text{font-family:'DM Serif Display',serif;font-size:22px;color:var(--dark);line-height:1;}
+.logo-text span{color:var(--red);}
+.logo-tag{font-size:9px;color:var(--text-light);text-transform:uppercase;letter-spacing:2px;font-weight:700;margin-top:2px;}
+.header-right{display:flex;gap:16px;}
+.nav-link{font-size:13px;font-weight:700;color:var(--text-mid);text-decoration:none;}
+.nav-link:hover{color:var(--red);}
+.market-navigation-row:first-child{position:relative;}
+.market-swipe-cue{position:absolute;inset:0 0 0 auto;width:34px;display:grid;place-items:center;padding-left:9px;background:linear-gradient(90deg,transparent,var(--dark) 55%);color:#f3dbaf;font-size:23px;pointer-events:none;}
+.market-swipe-cue[hidden]{display:none;}
+
+/* HERO */
+.hero{background:linear-gradient(135deg,#1a1a1a 0%,#1a0a00 50%,#2e1200 100%);color:white;padding:22px 0 20px;text-align:center;}
+.hero-location{background:#f3cd7c;color:#2d1600;border:0;border-radius:24px;min-height:48px;padding:12px 20px;margin-bottom:8px;font:800 14px "Plus Jakarta Sans",sans-serif;letter-spacing:.6px;cursor:pointer;}
+.hero-location:hover{background:#ffdf9a;}
+.hero-location:focus-visible{outline:3px solid var(--red-dark);outline-offset:3px;}
+.hero-location:disabled{cursor:wait;opacity:.85;}
+.hero-location-status:not(:empty){margin:0 auto 14px;font-size:13px;}
+#near-me-city-status:not(:empty),#near-me-city-status a{color:var(--red-dark);}
+.nearby-section{padding:28px 0 0;}
+.nearby-section h2{margin-bottom:12px;}
+.nearby-section ol{list-style-position:inside;margin:0 0 16px;}
+.nearby-section li{padding:6px 0;}
+.nearby-section a{color:var(--red-dark);font-weight:700;}
+.nearby-section nav ul{display:flex;flex-wrap:wrap;gap:8px 18px;list-style:none;}
+.nearby-address{display:block;color:var(--text-mid);font-size:13px;}
+.hero h1{font-family:'DM Serif Display',serif;font-size:36px;line-height:1.2;margin-bottom:8px;}
+.hero-promise{display:inline-flex;align-items:center;gap:6px;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.1);padding:6px 12px;border-radius:20px;font-size:12px;font-weight:600;color:white;margin-bottom:10px;}
+.hero-stats{font-size:15px;font-weight:700;color:#f3cd7c;}
+.hero-banner-wrap{margin-top:16px;width:100%;}
+.hero-banner-wrap ins{display:block;max-width:610px;margin:0 auto;text-decoration:none;}
+.hero-banner-wrap ins img{display:block;max-width:100%;height:auto;}
+
+/* CITIES SECTION */
+.cities-section{padding:20px 0 36px;}
+.section-header{text-align:center;margin-bottom:28px;}
+.cities-section .section-header{margin-bottom:20px;}
+.section-header h2{font-family:'DM Serif Display',serif;font-size:28px;color:var(--dark);margin-bottom:4px;}
+.sh-sub{font-size:13px;color:var(--text-light);font-weight:500;}
+.city-grid{display:flex;flex-direction:column;gap:12px;}
+.city-card{display:flex;align-items:center;justify-content:space-between;background:var(--white);border:1.5px solid var(--border);border-radius:var(--r-lg);padding:16px 20px;text-decoration:none;transition:all .2s;}
+.city-card:hover{border-color:var(--red);box-shadow:var(--shadow-m);}
+.city-card-body h3{font-size:18px;font-weight:800;color:var(--dark);margin-bottom:2px;}
+.city-meta{font-size:12px;color:var(--text-light);margin-bottom:8px;}
+.city-tags{display:flex;gap:6px;flex-wrap:wrap;}
+.city-tag{font-size:10px;font-weight:700;padding:4px 10px;background:var(--gold-light);color:var(--gold);border-radius:12px;text-transform:uppercase;letter-spacing:.5px;}
+.city-card-right{display:flex;align-items:center;gap:16px;text-align:right;}
+.city-count{font-family:'DM Serif Display',serif;font-size:28px;color:var(--red);line-height:1;}
+.city-count-lbl{font-size:9px;text-transform:uppercase;letter-spacing:1px;color:var(--text-light);font-weight:600;}
+.live-badge{font-size:9px;font-weight:800;padding:4px 10px;background:var(--red);color:white;border-radius:10px;text-transform:uppercase;letter-spacing:.5px;}
+.city-card-arrow{font-size:20px;color:var(--text-light);transition:transform .2s;}
+.city-card:hover .city-card-arrow{transform:translateX(4px);color:var(--red);}
+@media(max-width:599px){
+  .city-grid{gap:8px;}
+  .city-card{align-items:flex-start;gap:10px;padding:12px 14px;}
+  .city-card-body{min-width:0;}
+  .city-card-body h3{font-size:16px;line-height:1.25;}
+  .city-meta{margin-bottom:0;color:var(--text-mid);line-height:1.4;}
+  .city-tags,.live-badge{display:none;}
+  .city-card-right{gap:8px;white-space:nowrap;}
+  .city-card-right > div{display:flex;align-items:baseline;gap:4px;}
+  .city-count{font-size:20px;}
+  .city-count-lbl{color:var(--text-mid);letter-spacing:.3px;}
+  .city-card-arrow{font-size:16px;}
+}
+
+/* FEATURE SECTION */
+.feature-section{background:var(--white);padding:48px 0;border-top:1px solid var(--border);}
+.feature-grid{display:grid;grid-template-columns:1fr;gap:24px;}
+@media(min-width:600px){.feature-grid{grid-template-columns:repeat(3,1fr);}}
+.feature-block{text-align:center;padding:20px;}
+.fb-ico{font-size:32px;margin-bottom:12px;}
+.feature-block h3{font-size:16px;font-weight:800;color:var(--dark);margin-bottom:8px;}
+.feature-block p{font-size:13px;color:var(--text-mid);line-height:1.6;}
+
+/* FOOTER */
+footer{background:var(--dark);padding:32px 0;text-align:center;}
+.footer-logo{color:white;font-family:'DM Serif Display',serif;font-size:20px;margin-bottom:16px;}
+.footer-logo span{color:var(--red);}
+.footer-links{display:flex;justify-content:center;flex-wrap:wrap;gap:8px 20px;margin-bottom:20px;}
+.footer-links a{font-size:12px;font-weight:700;color:var(--gold);text-decoration:none;}
+.footer-links a:hover{text-decoration:underline;}
+.footer-copy{font-size:11px;color:rgba(255,255,255,.4);}
+.footer-banner-wrap{padding:24px 16px;text-align:center;}
+.footer-banner-wrap ins{display:block;max-width:610px;margin:0 auto;text-decoration:none;}
+.footer-banner-wrap ins img{display:block;max-width:100%;height:auto;}
+.mid-banner-wrap{padding:16px 0;text-align:center;}
+.mid-banner-wrap ins{display:block;max-width:610px;margin:0 auto;text-decoration:none;}
+.mid-banner-wrap ins img{display:block;max-width:100%;height:auto;}
+
+.brands-main{padding:8px 0 28px;}
+.brand-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;list-style:none;}
+@media(min-width:600px){.brand-grid{grid-template-columns:repeat(3,minmax(0,1fr));}}
+@media(min-width:860px){.brand-grid{grid-template-columns:repeat(4,minmax(0,1fr));}}
+.brand-card{display:flex;flex-direction:column;align-items:center;gap:6px;height:100%;padding:12px 10px;background:var(--white);border:1.5px solid var(--border);border-radius:var(--r-lg);text-decoration:none;text-align:center;}
+.brand-card:hover,.brand-card:focus-visible{border-color:var(--red);box-shadow:var(--shadow-m);}
+.brand-logo{display:flex;align-items:center;justify-content:center;width:100%;height:80px;border-radius:var(--r);}
+.brand-logo.dark{background:var(--dark);}
+.brand-logo img{max-width:90%;max-height:70px;width:auto;height:auto;}
+.brand-name{font-size:13px;font-weight:800;color:var(--dark);line-height:1.3;}
+.brand-find{margin-top:auto;font-size:11px;font-weight:700;color:var(--red-dark);}
+.brand-note{margin-top:18px;font-size:12px;color:var(--text-mid);text-align:center;line-height:1.6;}
+.nav-link[aria-current="page"]{color:var(--red);}
+</style>
+<link rel="stylesheet" href="/assets/market-navigation.css">
+<script src="/assets/market-navigation.js" defer></script>
+</head>
+<body>
+
+<header>
+  <div class="container">
+    <div class="header-inner">
+      <a href="/" class="logo">
+        <div class="logo-mark">🍽️</div>
+        <div class="logo-text-wrap">
+          <div class="logo-text">Let's <span>Eat Out</span></div>
+          <div class="logo-tag">Arizona, California &amp; Texas Dining</div>
+        </div>
+      </a>
+      <div class="header-right">
+        <a href="/brands/" class="nav-link" aria-current="page">Brands</a>
+        <a href="/#cities" class="nav-link">Cities</a>
+        <a href="/#about" class="nav-link">About</a>
+      </div>
+    </div>
+  </div>
+  <nav class="market-navigation" aria-label="Dining markets">
+    <div class="market-navigation-row">
+      <span class="market-navigation-state" id="markets-arizona">Arizona</span>
+      <div class="market-navigation-links" role="group" aria-labelledby="markets-arizona">
+        <a href="/scottsdale">Scottsdale</a>
+        <a href="/sedona">Sedona</a>
+        <a href="/prescott">Prescott</a>
+        <a href="/cave-creek">Cave Creek · Carefree</a>
+        <a href="/wickenburg">Wickenburg</a>
+        <a href="/peoria">Peoria</a>
+        <a href="/queen-creek">Queen Creek</a>
+        <a href="/flagstaff">Flagstaff</a>
+        <a href="/buckeye">Buckeye</a>
+        <a href="/verde-valley">Verde Valley</a>
+        <a href="/payson">Payson</a>
+        <a href="/globe">Globe</a>
+        <a href="/show-low">Show Low</a>
+        <a href="/kingman">Kingman</a>
+        <a href="/us-60">US-60 Corridor</a>
+        <a href="/winslow">Winslow</a>
+        <a href="/benson">Benson</a>
+        <a href="/willcox">Willcox</a>
+        <a href="/tombstone">Tombstone</a>
+        <a href="/grand-canyon">Grand Canyon</a>
+      </div>
+      <span class="market-swipe-cue" aria-hidden="true" hidden>›</span>
+    </div>
+    <div class="market-navigation-row">
+      <span class="market-navigation-state" id="markets-california">California</span>
+      <div class="market-navigation-links" role="group" aria-labelledby="markets-california">
+        <a href="/indio/">Indio</a>
+        <a href="/coachella/">Coachella</a>
+        <a href="/palm-desert/">Palm Desert</a>
+      </div>
+    </div>
+    <div class="market-navigation-row">
+      <span class="market-navigation-state" id="markets-baja">Baja California</span>
+      <div class="market-navigation-links" role="group" aria-labelledby="markets-baja">
+        <a href="/baja">All Baja</a>
+        <a href="/tijuana/">Tijuana</a>
+        <a href="/rosarito/">Rosarito</a>
+        <a href="/ensenada/">Ensenada</a>
+        <a href="/valle-de-guadalupe/">Valle de Guadalupe</a>
+        <a href="/maneadero-la-bufadora/">Maneadero · La Bufadora</a>
+        <a href="/san-vicente/">San Vicente</a>
+        <a href="/san-quintin/">San Quintín</a>
+        <a href="/el-rosario-catavina/">El Rosario · Cataviña</a>
+        <a href="/guerrero-negro/">Guerrero Negro</a>
+        <a href="/san-ignacio/">San Ignacio</a>
+        <a href="/ciudad-constitucion/">Ciudad Constitución</a>
+        <a href="/puerto-san-carlos/">Puerto San Carlos</a>
+        <a href="/todos-santos/">Todos Santos</a>
+        <a href="/pescadero-cerritos/">Pescadero · Cerritos</a>
+        <a href="/cabo-san-lucas/">Cabo San Lucas</a>
+        <a href="/san-jose-del-cabo/">San José del Cabo</a>
+        <a href="/los-barriles-east-cape/">Los Barriles</a>
+        <a href="/santiago-miraflores/">Santiago · Miraflores</a>
+        <a href="/el-triunfo/">El Triunfo</a>
+        <a href="/la-paz/">La Paz</a>
+        <a href="/loreto/">Loreto</a>
+        <a href="/mulege/">Mulegé</a>
+        <a href="/santa-rosalia/">Santa Rosalía</a>
+        <a href="/san-felipe/">San Felipe</a>
+        <a href="/mexicali/">Mexicali</a>
+        <a href="/tecate/">Tecate</a>
+        <a href="/los-algodones/">Los Algodones</a>
+      </div>
+    </div>
+    <div class="market-navigation-row">
+      <span class="market-navigation-state" id="markets-texas">Texas</span>
+      <div class="market-navigation-links" role="group" aria-labelledby="markets-texas">
+        <a href="/texas">All Texas</a>
+        <a href="/mineral-wells">Mineral Wells</a>
+        <a href="/weatherford">Weatherford</a>
+        <a href="/stephenville">Stephenville</a>
+        <a href="/gonzales">Gonzales</a>
+        <a href="/stanton">Stanton</a>
+        <a href="/decatur">Decatur</a>
+        <a href="/hamilton">Hamilton</a>
+        <a href="/karnes-city">Karnes City</a>
+      </div>
+    </div>
+  </nav>
+</header>
+
+<div class="hero">
+  <div class="container">
+    <h1>Chain Restaurant Locators</h1>
+    <p class="hero-stats">59 brands · Links go to each brand's own website</p>
+    <div class="hero-banner-wrap">
+  <ins data-revive-zoneid="31809" data-revive-id="727bec5e09208690b050ccfc6a45d384"></ins>
+  <script async src="//servedby.revive-adserver.net/asyncjs.php"></script>
+</div>
+  </div>
+</div>
+
+<main class="brands-main">
+  <div class="container">
+    <ul class="brand-grid" style="margin-top:18px">
+      <li><a class="brand-card" href="https://awrestaurants.com/locations/" target="_blank" rel="noopener">
+        <span class="brand-logo"><img src="/assets/brands/aw.png" alt="" width="360" height="131" loading="lazy" decoding="async"></span>
+        <span class="brand-name">A&amp;W Restaurants</span>
+        <span class="brand-find">Find a location</span>
+      </a></li>
+      <li><a class="brand-card" href="https://restaurants.applebees.com/en-us" target="_blank" rel="noopener">
+        <span class="brand-logo"><img src="/assets/brands/applebees.png" alt="" width="320" height="160" loading="lazy" decoding="async"></span>
+        <span class="brand-name">Applebee&#x27;s</span>
+        <span class="brand-find">Find a location</span>
+      </a></li>
+      <li><a class="brand-card" href="https://www.arbys.com/locations/" target="_blank" rel="noopener">
+        <span class="brand-logo"><img src="/assets/brands/arbys.png" alt="" width="160" height="160" loading="lazy" decoding="async"></span>
+        <span class="brand-name">Arby&#x27;s</span>
+        <span class="brand-find">Find a location</span>
+      </a></li>
+      <li><a class="brand-card" href="https://locations.auntieannes.com/" target="_blank" rel="noopener">
+        <span class="brand-logo"><img src="/assets/brands/auntie-annes.png" alt="" width="160" height="160" loading="lazy" decoding="async"></span>
+        <span class="brand-name">Auntie Anne&#x27;s</span>
+        <span class="brand-find">Find a location</span>
+      </a></li>
+      <li><a class="brand-card" href="https://locations.baskinrobbins.com/" target="_blank" rel="noopener">
+        <span class="brand-logo"><img src="/assets/brands/baskin-robbins.png" alt="" width="360" height="52" loading="lazy" decoding="async"></span>
+        <span class="brand-name">Baskin-Robbins</span>
+        <span class="brand-find">Find a location</span>
+      </a></li>
+      <li><a class="brand-card" href="https://www.buffalowildwings.com/locations/" target="_blank" rel="noopener">
+        <span class="brand-logo"><img src="/assets/brands/buffalo-wild-wings.png" alt="" width="161" height="160" loading="lazy" decoding="async"></span>
+        <span class="brand-name">Buffalo Wild Wings</span>
+        <span class="brand-find">Find a location</span>
+      </a></li>
+      <li><a class="brand-card" href="https://www.bk.com/store-locator" target="_blank" rel="noopener">
+        <span class="brand-logo"><img src="/assets/brands/burger-king.png" alt="" width="48" height="48" loading="lazy" decoding="async"></span>
+        <span class="brand-name">Burger King</span>
+        <span class="brand-find">Find a location</span>
+      </a></li>
+      <li><a class="brand-card" href="https://locations.thecheesecakefactory.com/" target="_blank" rel="noopener">
+        <span class="brand-logo"><img src="/assets/brands/cheesecake-factory.png" alt="" width="360" height="59" loading="lazy" decoding="async"></span>
+        <span class="brand-name">The Cheesecake Factory</span>
+        <span class="brand-find">Find a location</span>
+      </a></li>
+      <li><a class="brand-card" href="https://www.chick-fil-a.com/locations" target="_blank" rel="noopener">
+        <span class="brand-logo"><img src="/assets/brands/chick-fil-a.png" alt="" width="158" height="160" loading="lazy" decoding="async"></span>
+        <span class="brand-name">Chick-fil-A</span>
+        <span class="brand-find">Find a location</span>
+      </a></li>
+      <li><a class="brand-card" href="https://www.chilis.com/locations" target="_blank" rel="noopener">
+        <span class="brand-logo"><img src="/assets/brands/chilis.png" alt="" width="299" height="160" loading="lazy" decoding="async"></span>
+        <span class="brand-name">Chili&#x27;s</span>
+        <span class="brand-find">Find a location</span>
+      </a></li>
+      <li><a class="brand-card" href="https://locations.chipotle.com/" target="_blank" rel="noopener">
+        <span class="brand-logo"><img src="/assets/brands/chipotle.png" alt="" width="160" height="160" loading="lazy" decoding="async"></span>
+        <span class="brand-name">Chipotle Mexican Grill</span>
+        <span class="brand-find">Find a location</span>
+      </a></li>
+      <li><a class="brand-card" href="https://locations.chuckecheese.com/" target="_blank" rel="noopener">
+        <span class="brand-logo"><img src="/assets/brands/chuck-e-cheese.png" alt="" width="108" height="160" loading="lazy" decoding="async"></span>
+        <span class="brand-name">Chuck E. Cheese</span>
+        <span class="brand-find">Find a location</span>
+      </a></li>
+      <li><a class="brand-card" href="https://locations.cinnabon.com/" target="_blank" rel="noopener">
+        <span class="brand-logo"><img src="/assets/brands/cinnabon.png" alt="" width="174" height="160" loading="lazy" decoding="async"></span>
+        <span class="brand-name">Cinnabon</span>
+        <span class="brand-find">Find a location</span>
+      </a></li>
+      <li><a class="brand-card" href="https://www.coldstonecreamery.com/locator/" target="_blank" rel="noopener">
+        <span class="brand-logo"><img src="/assets/brands/cold-stone.png" alt="" width="360" height="73" loading="lazy" decoding="async"></span>
+        <span class="brand-name">Cold Stone Creamery</span>
+        <span class="brand-find">Find a location</span>
+      </a></li>
+      <li><a class="brand-card" href="https://www.crackerbarrel.com/locations" target="_blank" rel="noopener">
+        <span class="brand-logo"><img src="/assets/brands/cracker-barrel.png" alt="" width="304" height="160" loading="lazy" decoding="async"></span>
+        <span class="brand-name">Cracker Barrel</span>
+        <span class="brand-find">Find a location</span>
+      </a></li>
+      <li><a class="brand-card" href="https://www.culvers.com/locator" target="_blank" rel="noopener">
+        <span class="brand-logo"><img src="/assets/brands/culvers.png" alt="" width="343" height="160" loading="lazy" decoding="async"></span>
+        <span class="brand-name">Culver&#x27;s</span>
+        <span class="brand-find">Find a location</span>
+      </a></li>
+      <li><a class="brand-card" href="https://www.dairyqueen.com/en-us/locations/" target="_blank" rel="noopener">
+        <span class="brand-logo"><img src="/assets/brands/dairy-queen.png" alt="" width="82" height="54" loading="lazy" decoding="async"></span>
+        <span class="brand-name">Dairy Queen</span>
+        <span class="brand-find">Find a location</span>
+      </a></li>
+      <li><a class="brand-card" href="https://www.daveandbusters.com/us/en/about/locations" target="_blank" rel="noopener">
+        <span class="brand-logo"><img src="/assets/brands/dave-and-busters.png" alt="" width="160" height="160" loading="lazy" decoding="async"></span>
+        <span class="brand-name">Dave &amp; Buster&#x27;s</span>
+        <span class="brand-find">Find a location</span>
+      </a></li>
+      <li><a class="brand-card" href="https://locations.dennys.com/" target="_blank" rel="noopener">
+        <span class="brand-logo"><img src="/assets/brands/dennys.png" alt="" width="309" height="160" loading="lazy" decoding="async"></span>
+        <span class="brand-name">Denny&#x27;s</span>
+        <span class="brand-find">Find a location</span>
+      </a></li>
+      <li><a class="brand-card" href="https://pizza.dominos.com/" target="_blank" rel="noopener">
+        <span class="brand-logo"><img src="/assets/brands/dominos.png" alt="" width="48" height="48" loading="lazy" decoding="async"></span>
+        <span class="brand-name">Domino&#x27;s</span>
+        <span class="brand-find">Find a location</span>
+      </a></li>
+      <li><a class="brand-card" href="https://www.dunkindonuts.com/locations/" target="_blank" rel="noopener">
+        <span class="brand-logo"><img src="/assets/brands/dunkin.png" alt="" width="116" height="160" loading="lazy" decoding="async"></span>
+        <span class="brand-name">Dunkin&#x27;</span>
+        <span class="brand-find">Find a location</span>
+      </a></li>
+      <li><a class="brand-card" href="https://restaurants.fiveguys.com/" target="_blank" rel="noopener">
+        <span class="brand-logo"><img src="/assets/brands/five-guys.png" alt="" width="48" height="48" loading="lazy" decoding="async"></span>
+        <span class="brand-name">Five Guys</span>
+        <span class="brand-find">Find a location</span>
+      </a></li>
+      <li><a class="brand-card" href="https://www.goldencorral.com/locations/" target="_blank" rel="noopener">
+        <span class="brand-logo"><img src="/assets/brands/golden-corral.png" alt="" width="100" height="39" loading="lazy" decoding="async"></span>
+        <span class="brand-name">Golden Corral</span>
+        <span class="brand-find">Find a location</span>
+      </a></li>
+      <li><a class="brand-card" href="https://cafe.hardrock.com/locations.aspx" target="_blank" rel="noopener">
+        <span class="brand-logo"><img src="/assets/brands/hard-rock-cafe.png" alt="" width="114" height="114" loading="lazy" decoding="async"></span>
+        <span class="brand-name">Hard Rock Cafe</span>
+        <span class="brand-find">Find a location</span>
+      </a></li>
+    </ul>
+    <div class="mid-banner-wrap">
+  <ins data-revive-zoneid="31812" data-revive-id="727bec5e09208690b050ccfc6a45d384"></ins>
+  <script async src="//servedby.revive-adserver.net/asyncjs.php"></script>
+</div>
+    <ul class="brand-grid">
+      <li><a class="brand-card" href="https://locations.hardees.com/" target="_blank" rel="noopener">
+        <span class="brand-logo"><img src="/assets/brands/hardees.png" alt="" width="168" height="48" loading="lazy" decoding="async"></span>
+        <span class="brand-name">Hardee&#x27;s</span>
+        <span class="brand-find">Find a location</span>
+      </a></li>
+      <li><a class="brand-card" href="https://restaurants.ihop.com/en-us" target="_blank" rel="noopener">
+        <span class="brand-logo"><img src="/assets/brands/ihop.png" alt="" width="295" height="160" loading="lazy" decoding="async"></span>
+        <span class="brand-name">IHOP</span>
+        <span class="brand-find">Find a location</span>
+      </a></li>
+      <li><a class="brand-card" href="https://www.in-n-out.com/locations" target="_blank" rel="noopener">
+        <span class="brand-logo"><img src="/assets/brands/in-n-out.png" alt="" width="277" height="160" loading="lazy" decoding="async"></span>
+        <span class="brand-name">In-N-Out Burger</span>
+        <span class="brand-find">Find a location</span>
+      </a></li>
+      <li><a class="brand-card" href="https://www.jerseymikes.com/locations" target="_blank" rel="noopener">
+        <span class="brand-logo"><img src="/assets/brands/jersey-mikes.png" alt="" width="220" height="160" loading="lazy" decoding="async"></span>
+        <span class="brand-name">Jersey Mike&#x27;s Subs</span>
+        <span class="brand-find">Find a location</span>
+      </a></li>
+      <li><a class="brand-card" href="https://locations.jimmyjohns.com/" target="_blank" rel="noopener">
+        <span class="brand-logo"><img src="/assets/brands/jimmy-johns.png" alt="" width="96" height="96" loading="lazy" decoding="async"></span>
+        <span class="brand-name">Jimmy John&#x27;s</span>
+        <span class="brand-find">Find a location</span>
+      </a></li>
+      <li><a class="brand-card" href="https://locations.kfc.com/" target="_blank" rel="noopener">
+        <span class="brand-logo"><img src="/assets/brands/kfc.png" alt="" width="50" height="61" loading="lazy" decoding="async"></span>
+        <span class="brand-name">KFC</span>
+        <span class="brand-find">Find a location</span>
+      </a></li>
+      <li><a class="brand-card" href="https://www.krispykreme.com/locate/location-search" target="_blank" rel="noopener">
+        <span class="brand-logo"><img src="/assets/brands/krispy-kreme.png" alt="" width="360" height="124" loading="lazy" decoding="async"></span>
+        <span class="brand-name">Krispy Kreme</span>
+        <span class="brand-find">Find a location</span>
+      </a></li>
+      <li><a class="brand-card" href="https://order.littlecaesars.com/en-us/order/pickup/" target="_blank" rel="noopener">
+        <span class="brand-logo"><img src="/assets/brands/little-caesars.png" alt="" width="360" height="102" loading="lazy" decoding="async"></span>
+        <span class="brand-name">Little Caesars</span>
+        <span class="brand-find">Find a location</span>
+      </a></li>
+      <li><a class="brand-card" href="https://www.longhornsteakhouse.com/locations/location-search" target="_blank" rel="noopener">
+        <span class="brand-logo"><img src="/assets/brands/longhorn.png" alt="" width="190" height="58" loading="lazy" decoding="async"></span>
+        <span class="brand-name">LongHorn Steakhouse</span>
+        <span class="brand-find">Find a location</span>
+      </a></li>
+      <li><a class="brand-card" href="https://www.mariecallenders.com/locations" target="_blank" rel="noopener">
+        <span class="brand-logo"><img src="/assets/brands/marie-callenders.png" alt="" width="360" height="87" loading="lazy" decoding="async"></span>
+        <span class="brand-name">Marie Callender&#x27;s</span>
+        <span class="brand-find">Find a location</span>
+      </a></li>
+      <li><a class="brand-card" href="https://www.mcdonalds.com/us/en-us/restaurant-locator.html" target="_blank" rel="noopener">
+        <span class="brand-logo"><img src="/assets/brands/mcdonalds.png" alt="" width="183" height="160" loading="lazy" decoding="async"></span>
+        <span class="brand-name">McDonald&#x27;s</span>
+        <span class="brand-find">Find a location</span>
+      </a></li>
+      <li><a class="brand-card" href="https://www.mrsfieldsstores.com/stores" target="_blank" rel="noopener">
+        <span class="brand-logo"><img src="/assets/brands/mrs-fields.png" alt="" width="300" height="93" loading="lazy" decoding="async"></span>
+        <span class="brand-name">Mrs. Fields</span>
+        <span class="brand-find">Find a location</span>
+      </a></li>
+      <li><a class="brand-card" href="https://restaurants.nathansfamous.com/locations/" target="_blank" rel="noopener">
+        <span class="brand-logo"><img src="/assets/brands/nathans-famous.png" alt="" width="360" height="99" loading="lazy" decoding="async"></span>
+        <span class="brand-name">Nathan&#x27;s Famous</span>
+        <span class="brand-find">Find a location</span>
+      </a></li>
+      <li><a class="brand-card" href="https://www.olivegarden.com/locations/location-search" target="_blank" rel="noopener">
+        <span class="brand-logo"><img src="/assets/brands/olive-garden.png" alt="" width="245" height="160" loading="lazy" decoding="async"></span>
+        <span class="brand-name">Olive Garden</span>
+        <span class="brand-find">Find a location</span>
+      </a></li>
+      <li><a class="brand-card" href="https://locations.outback.com/" target="_blank" rel="noopener">
+        <span class="brand-logo dark"><img src="/assets/brands/outback.png" alt="" width="360" height="133" loading="lazy" decoding="async"></span>
+        <span class="brand-name">Outback Steakhouse</span>
+        <span class="brand-find">Find a location</span>
+      </a></li>
+      <li><a class="brand-card" href="https://www.pandaexpress.com/locations" target="_blank" rel="noopener">
+        <span class="brand-logo"><img src="/assets/brands/panda-express.png" alt="" width="160" height="160" loading="lazy" decoding="async"></span>
+        <span class="brand-name">Panda Express</span>
+        <span class="brand-find">Find a location</span>
+      </a></li>
+      <li><a class="brand-card" href="https://www.panerabread.com/en-us/cafe/locations/" target="_blank" rel="noopener">
+        <span class="brand-logo"><img src="/assets/brands/panera.png" alt="" width="100" height="38" loading="lazy" decoding="async"></span>
+        <span class="brand-name">Panera Bread</span>
+        <span class="brand-find">Find a location</span>
+      </a></li>
+      <li><a class="brand-card" href="https://locations.papajohns.com/" target="_blank" rel="noopener">
+        <span class="brand-logo"><img src="/assets/brands/papa-johns.png" alt="" width="360" height="67" loading="lazy" decoding="async"></span>
+        <span class="brand-name">Papa John&#x27;s</span>
+        <span class="brand-find">Find a location</span>
+      </a></li>
+      <li><a class="brand-card" href="https://locations.pizzahut.com/" target="_blank" rel="noopener">
+        <span class="brand-logo"><img src="/assets/brands/pizza-hut.png" alt="" width="199" height="160" loading="lazy" decoding="async"></span>
+        <span class="brand-name">Pizza Hut</span>
+        <span class="brand-find">Find a location</span>
+      </a></li>
+      <li><a class="brand-card" href="https://www.popeyes.com/store-locator" target="_blank" rel="noopener">
+        <span class="brand-logo"><img src="/assets/brands/popeyes.png" alt="" width="360" height="94" loading="lazy" decoding="async"></span>
+        <span class="brand-name">Popeyes</span>
+        <span class="brand-find">Find a location</span>
+      </a></li>
+      <li><a class="brand-card" href="https://locations.raisingcanes.com/" target="_blank" rel="noopener">
+        <span class="brand-logo"><img src="/assets/brands/raising-canes.png" alt="" width="112" height="75" loading="lazy" decoding="async"></span>
+        <span class="brand-name">Raising Cane&#x27;s Chicken Fingers</span>
+        <span class="brand-find">Find a location</span>
+      </a></li>
+      <li><a class="brand-card" href="https://www.redlobster.com/seafood-restaurants/" target="_blank" rel="noopener">
+        <span class="brand-logo"><img src="/assets/brands/red-lobster.png" alt="" width="64" height="31" loading="lazy" decoding="async"></span>
+        <span class="brand-name">Red Lobster</span>
+        <span class="brand-find">Find a location</span>
+      </a></li>
+      <li><a class="brand-card" href="https://www.redrobin.com/find-us" target="_blank" rel="noopener">
+        <span class="brand-logo"><img src="/assets/brands/red-robin.png" alt="" width="164" height="160" loading="lazy" decoding="async"></span>
+        <span class="brand-name">Red Robin</span>
+        <span class="brand-find">Find a location</span>
+      </a></li>
+      <li><a class="brand-card" href="https://shakeshack.com/locations" target="_blank" rel="noopener">
+        <span class="brand-logo"><img src="/assets/brands/shake-shack.png" alt="" width="142" height="160" loading="lazy" decoding="async"></span>
+        <span class="brand-name">Shake Shack</span>
+        <span class="brand-find">Find a location</span>
+      </a></li>
+      <li><a class="brand-card" href="https://www.sonicdrivein.com/locations/" target="_blank" rel="noopener">
+        <span class="brand-logo"><img src="/assets/brands/sonic.png" alt="" width="302" height="160" loading="lazy" decoding="async"></span>
+        <span class="brand-name">Sonic</span>
+        <span class="brand-find">Find a location</span>
+      </a></li>
+      <li><a class="brand-card" href="https://www.starbucks.com/store-locator" target="_blank" rel="noopener">
+        <span class="brand-logo"><img src="/assets/brands/starbucks.png" alt="" width="160" height="160" loading="lazy" decoding="async"></span>
+        <span class="brand-name">Starbucks</span>
+        <span class="brand-find">Find a location</span>
+      </a></li>
+      <li><a class="brand-card" href="https://www.steaknshake.com/locations/" target="_blank" rel="noopener">
+        <span class="brand-logo"><img src="/assets/brands/steak-n-shake.png" alt="" width="176" height="129" loading="lazy" decoding="async"></span>
+        <span class="brand-name">Steak &#x27;n Shake</span>
+        <span class="brand-find">Find a location</span>
+      </a></li>
+      <li><a class="brand-card" href="https://restaurants.subway.com/" target="_blank" rel="noopener">
+        <span class="brand-logo"><img src="/assets/brands/subway.png" alt="" width="176" height="35" loading="lazy" decoding="async"></span>
+        <span class="brand-name">Subway</span>
+        <span class="brand-find">Find a location</span>
+      </a></li>
+      <li><a class="brand-card" href="https://locations.tacobell.com/" target="_blank" rel="noopener">
+        <span class="brand-logo"><img src="/assets/brands/taco-bell.png" alt="" width="360" height="44" loading="lazy" decoding="async"></span>
+        <span class="brand-name">Taco Bell</span>
+        <span class="brand-find">Find a location</span>
+      </a></li>
+      <li><a class="brand-card" href="https://www.texasroadhouse.com/location" target="_blank" rel="noopener">
+        <span class="brand-logo"><img src="/assets/brands/texas-roadhouse.png" alt="" width="158" height="86" loading="lazy" decoding="async"></span>
+        <span class="brand-name">Texas Roadhouse</span>
+        <span class="brand-find">Find a location</span>
+      </a></li>
+      <li><a class="brand-card" href="https://locations.tgifridays.com/" target="_blank" rel="noopener">
+        <span class="brand-logo"><img src="/assets/brands/tgi-fridays.png" alt="" width="196" height="74" loading="lazy" decoding="async"></span>
+        <span class="brand-name">TGI Friday&#x27;s</span>
+        <span class="brand-find">Find a location</span>
+      </a></li>
+      <li><a class="brand-card" href="https://locations.wafflehouse.com/" target="_blank" rel="noopener">
+        <span class="brand-logo"><img src="/assets/brands/waffle-house.png" alt="" width="360" height="117" loading="lazy" decoding="async"></span>
+        <span class="brand-name">Waffle House</span>
+        <span class="brand-find">Find a location</span>
+      </a></li>
+      <li><a class="brand-card" href="https://locations.wendys.com/" target="_blank" rel="noopener">
+        <span class="brand-logo"><img src="/assets/brands/wendys.png" alt="" width="142" height="133" loading="lazy" decoding="async"></span>
+        <span class="brand-name">Wendy&#x27;s</span>
+        <span class="brand-find">Find a location</span>
+      </a></li>
+      <li><a class="brand-card" href="https://www.whitecastle.com/locations" target="_blank" rel="noopener">
+        <span class="brand-logo"><img src="/assets/brands/white-castle.png" alt="" width="70" height="60" loading="lazy" decoding="async"></span>
+        <span class="brand-name">White Castle</span>
+        <span class="brand-find">Find a location</span>
+      </a></li>
+      <li><a class="brand-card" href="https://www.wingstop.com/locations" target="_blank" rel="noopener">
+        <span class="brand-logo"><img src="/assets/brands/wingstop.png" alt="" width="139" height="49" loading="lazy" decoding="async"></span>
+        <span class="brand-name">Wingstop</span>
+        <span class="brand-find">Find a location</span>
+      </a></li>
+    </ul>
+    <p class="brand-note">Brand names and logos are trademarks of their owners. LetsEatOut.ai is not affiliated with or endorsed by these companies.</p>
+  </div>
+</main>
+
+<div class="footer-banner-wrap">
+  <ins data-revive-zoneid="31811" data-revive-id="727bec5e09208690b050ccfc6a45d384"></ins>
+  <script async src="//servedby.revive-adserver.net/asyncjs.php"></script>
+</div>
+<footer>
+  <div class="container">
+    <div class="footer-logo">Let's <span>Eat Out</span></div>
+    <div class="footer-links">
+      <a href="/scottsdale">Scottsdale</a>
+      <a href="/sedona">Sedona</a>
+      <a href="/prescott">Prescott</a>
+      <a href="/cave-creek">Cave Creek</a>
+      <a href="/wickenburg">Wickenburg</a>
+      <a href="/peoria">Peoria</a>
+      <a href="/queen-creek">Queen Creek</a>
+      <a href="/flagstaff">Flagstaff</a>
+      <a href="/buckeye">Buckeye</a>
+      <a href="/verde-valley">Verde Valley</a>
+      <a href="/payson">Payson</a>
+      <a href="/globe">Globe</a>
+      <a href="/show-low">Show Low</a>
+      <a href="/kingman">Kingman</a>
+      <a href="/us-60">US-60 Corridor</a>
+      <a href="/winslow">Winslow</a>
+      <a href="/benson">Benson</a>
+      <a href="/willcox">Willcox</a>
+      <a href="/tombstone">Tombstone</a>
+      <a href="/grand-canyon">Grand Canyon</a>
+      <a href="/indio/">Indio</a>
+      <a href="/coachella/">Coachella</a>
+      <a href="/palm-desert/">Palm Desert</a>
+      <a href="/mineral-wells">Mineral Wells</a>
+      <a href="/weatherford">Weatherford</a>
+      <a href="/stephenville">Stephenville</a>
+      <a href="/gonzales">Gonzales</a>
+      <a href="/stanton">Stanton</a>
+      <a href="/decatur">Decatur</a>
+      <a href="/hamilton">Hamilton</a>
+      <a href="/karnes-city">Karnes City</a>
+    </div>
+    <div class="footer-copy">© 2026 LetsEatOut.ai · Free Restaurant Directory for Arizona, California &amp; Texas · <a href="/privacy" style="color:rgba(255,255,255,.5)">Privacy</a> · <a href="/terms" style="color:rgba(255,255,255,.5)">Terms</a></div>
+  </div>
+</footer>
+<script>
+(() => {
+  const links = document.querySelector('[aria-labelledby="markets-arizona"]');
+  const cue = document.querySelector('.market-swipe-cue');
+  const update = () => {
+    cue.hidden = links.scrollWidth - links.clientWidth - links.scrollLeft <= 1;
+  };
+  links.addEventListener('scroll', update, { passive: true });
+  window.addEventListener('resize', update);
+  document.fonts?.ready.then(update);
+  update();
+})();
+</script>
+</body>
+</html>

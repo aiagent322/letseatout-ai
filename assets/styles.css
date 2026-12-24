@@ -285,3 +285,8 @@ footer .legal{line-height:1.6;}
 
 /* Ad image fills */
 .ad-zone img{display:block;width:100%;height:auto;border-radius:var(--r);}
+
+/* Optional local editorial reviews: no space reserved for inactive ratings. */
+.leo-editorial-rating{display:flex;align-items:center;flex-wrap:wrap;gap:6px;margin:3px 0 6px;font-size:12px;font-weight:700;color:#4a3830;line-height:1.35}
+.leo-editorial-stars{font-size:18px;letter-spacing:1px;color:#8b5b0a;line-height:1.15}
+

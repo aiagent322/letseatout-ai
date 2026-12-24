@@ -21,3 +21,16 @@ if (marketHeader) {
     }
   }
 }
+
+// Public editorial stars are optional; no consumer-facing editing controls.
+// Read the market's own DATA at DOM ready and leave cards unchanged on errors.
+document.addEventListener('DOMContentLoaded',()=>{
+  for(const el of document.querySelectorAll('.hero-promise, .hero-sub')) {
+    const walker=document.createTreeWalker(el,NodeFilter.SHOW_TEXT);
+    while(walker.nextNode())walker.currentNode.textContent=walker.currentNode.textContent.replace(/\bNo reviews\b/gi,'No consumer reviews');
+  }
+  if(typeof DATA!=='undefined' && Array.isArray(DATA) && document.getElementById('listingGrid')) {
+    import('/assets/editorial-ratings.mjs').then(m=>m.init(DATA)).catch(()=>{});
+  }
+});
+

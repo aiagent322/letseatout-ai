@@ -28,3 +28,5 @@ Official references:
 - https://developers.cloudflare.com/pages/functions/api-reference/
 - https://developers.cloudflare.com/pages/functions/routing/
 - https://developers.cloudflare.com/cloudflare-one/access-controls/applications/http-apps/authorization-cookie/validating-json/
+
+Local validation: seven automated tests and in-memory SQLite schema/activation checks passed. Actual Sedona, Verde Valley, Tijuana and Wickenburg catalogs parsed 94, 74, 100 and 36 eligible restaurant IDs respectively (including older trailing-comma data). Browser-level verification remains required; the local Chromium executable was unavailable.

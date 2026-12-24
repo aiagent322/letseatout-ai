@@ -32,7 +32,10 @@ export function mayEdit(members,market) {
 export function parseCatalog(html) {
   const m=html.match(/(?:^|\n)\s*const DATA\s*=\s*(\[[\s\S]*?\r?\n\s*\]);/);
   if (!m) return [];
-  const records=JSON.parse(m[1]), counts=new Map();
+  // Some older market arrays are JSON-compatible JavaScript with trailing commas.
+  // Strip only commas outside quoted strings, then parse JSON; never execute page scripts.
+  const clean=m[1].replace(/"(?:\\.|[^"\\])*"|(,)(?=\s*[}\]])/g,(match,comma)=>comma?'':match);
+  const records=JSON.parse(clean), counts=new Map();
   if (!Array.isArray(records)) return [];
   for (const r of records) if (listingId(r.id)) counts.set(r.id,(counts.get(r.id)||0)+1);
   return records.filter(r=>counts.get(r.id)===1).map(r=>({id:r.id,name:String(r.name||''),address:String(r.address||''),city:String(r.city||'')}));

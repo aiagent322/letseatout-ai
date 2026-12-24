@@ -18,6 +18,7 @@ test('match both real map-query formats; fail closed on ambiguous or missing IDs
 test('catalog only returns stable, unique IDs; no guessed listing',()=>{
   assert.deepEqual(parseCatalog('const DATA = [\n'+JSON.stringify(r)+'\n];'),[{id:r.id,name:r.name,address:r.address,city:r.city}]);
   assert.deepEqual(parseCatalog('const DATA = [\n'+JSON.stringify(r)+','+JSON.stringify(r)+'\n];'),[]);
+  assert.equal(parseCatalog('const DATA = [\n'+JSON.stringify({...r,name:'Name,]'})+',\n];')[0].name,'Name,]');
 });
 test('permission and explicit opt in',()=>{
   const agent=[{role:'agent',market:'sedona'}];
